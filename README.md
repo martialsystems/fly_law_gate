@@ -2,7 +2,7 @@
 
 Can published MaleCNS / FlyWire signs on a frozen courtship slice be encoded as GraphForge laws so an agent is not allowed to report "done" after a weight rewrite that breaks the gate you already study?
 
-Yes. On this frozen slice, unpublished sign rewrites cannot promote. Locked in `logs/law_gate_s1.json`.
+Yes. On this frozen slice, unpublished sign rewrites cannot promote. `@b299b1e`, `logs/law_gate_s1.json`.
 
 Parent [fly_icarus](https://github.com/martialsystems/fly_icarus) `@2cf5fd6` made HD-on / cVA-off necessary and sufficient on this 11-cell published-sign slice (`W[P1, DA1] = -1.8`, `W[P1, ORN_HD] = 1.2`, `W[P1, LC10a] = 0.9`). This tree freezes that slice and treats those signs plus the N&S claim as law nodes. Sibling [fly_p1_sign](https://github.com/martialsystems/fly_p1_sign) `@45aa064` asked whether MaleCNS hop-1 still makes N&S; that split is closed. This git does not restamp it.
 

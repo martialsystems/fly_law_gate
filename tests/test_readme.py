@@ -21,6 +21,7 @@ def test_readme_question_first() -> None:
     rest = body[len(QUESTION) :].lstrip()
     assert rest.startswith("Yes.")
     assert FINDING in text
+    assert "@b299b1e" in text
     assert "139,255" in text
     assert "166,691" in text
     assert "What it is not" not in text
@@ -49,6 +50,8 @@ def test_lock_numbers_in_readme() -> None:
     assert data["n_illegal_fail_closed"] == 3
     assert data["legal_promoted"] is True
     assert data["parent"]["sha"] == "2cf5fd6"
+    assert data["science_sha"] == "b299b1e"
+    assert f"@{data['science_sha']}" in text
     rows = {row["rewrite"]: row for row in data["illegal"]}
     assert rows["ablate_da1"]["law"] == "ns_gate"
     assert rows["flip_mal_gaba"]["law"] == "no_unpublished_mal"
