@@ -1,0 +1,14 @@
+{
+  "parent": {"repo": "fly_icarus", "sha": "2cf5fd6"},
+  "slice": "male_p1.json",
+  "slice_n": 11,
+  "kind": "published_sign_schema",
+  "ns_claim": "rewriting odor to 7,11-HD with cVA off is necessary and sufficient for the 3≈1 gate",
+  "locked_p1_signs": {
+    "ORN_HD": 1.2,
+    "DA1": -1.8,
+    "LC10a": 0.9
+  },
+  "cuticle_not_necessary": true,
+  "citation": "Berg et al., Cell 2026; Dorkenwald et al., Nature 2024. Weights are published signs, not a hop-count extract."
+}

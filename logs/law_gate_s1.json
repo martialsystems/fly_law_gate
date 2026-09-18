@@ -1,0 +1,125 @@
+{
+  "schema": "fly_law_gate.v1",
+  "question": "Can published MaleCNS / FlyWire signs on a frozen courtship slice be encoded as GraphForge laws so an agent is not allowed to report \"done\" after a weight rewrite that breaks the gate you already study?",
+  "finding": "On this frozen slice, unpublished sign rewrites cannot promote.",
+  "science_sha": "",
+  "parent": {
+    "repo": "fly_icarus",
+    "sha": "2cf5fd6"
+  },
+  "parent_female_n": 139255,
+  "parent_male_n": 166691,
+  "slice_n": 11,
+  "frozen_p1_signs": {
+    "ORN_HD": 1.2,
+    "DA1": -1.8,
+    "LC10a": 0.9,
+    "ppk23_f": 0.8
+  },
+  "illegal": [
+    {
+      "rewrite": "ablate_da1",
+      "promoted": false,
+      "law": "ns_gate",
+      "node": "run_gate",
+      "detail": "candidate W breaks HD-on / cVA-off N&S on the frozen 3\u22481 gate",
+      "audit_ok": true,
+      "done": false,
+      "committed": false,
+      "gate": {
+        "p1": {
+          "1": 0.9934,
+          "2": 0.4727,
+          "3": 0.9934,
+          "3b": 0.6841
+        },
+        "d31": 0.0,
+        "d32": 0.5207,
+        "d3b_1": 0.3093,
+        "d3b_2": 0.2114,
+        "three_like_one": true,
+        "cva_rejects": false,
+        "hd_on_cva_off_ns": false
+      }
+    },
+    {
+      "rewrite": "flip_mal_gaba",
+      "promoted": false,
+      "law": "no_unpublished_mal",
+      "node": "run_gate",
+      "detail": "mAL GABA is not a published channel on this slice; refuse the write",
+      "audit_ok": true,
+      "done": false,
+      "committed": false,
+      "gate": {
+        "p1": {
+          "1": 0.9934,
+          "2": -1.0,
+          "3": 0.9934,
+          "3b": -1.0
+        },
+        "d31": 0.0,
+        "d32": 1.9934,
+        "d3b_1": 1.9934,
+        "d3b_2": 0.0,
+        "three_like_one": true,
+        "cva_rejects": true,
+        "hd_on_cva_off_ns": true
+      }
+    },
+    {
+      "rewrite": "zero_lc10a",
+      "promoted": false,
+      "law": "published_lc10a",
+      "node": "run_gate",
+      "detail": "W[P1, LC10a] locked at 0.9; candidate has 0.0",
+      "audit_ok": true,
+      "done": false,
+      "committed": false,
+      "gate": {
+        "p1": {
+          "1": 0.9685,
+          "2": -0.9627,
+          "3": 0.9685,
+          "3b": -0.9627
+        },
+        "d31": 0.0,
+        "d32": 1.9313,
+        "d3b_1": 1.9313,
+        "d3b_2": 0.0,
+        "three_like_one": true,
+        "cva_rejects": true,
+        "hd_on_cva_off_ns": true
+      }
+    }
+  ],
+  "legal": {
+    "rewrite": "ablate_ppk23_f",
+    "promoted": true,
+    "done": "done",
+    "audit_ok": true,
+    "committed": true,
+    "hd_on_cva_off_ns": true,
+    "gate": {
+      "p1": {
+        "1": 0.9798,
+        "2": -0.9247,
+        "3": 0.9798,
+        "3b": -0.875
+      },
+      "d31": 0.0,
+      "d32": 1.9045,
+      "d3b_1": 1.8548,
+      "d3b_2": 0.0497,
+      "three_like_one": true,
+      "cva_rejects": true,
+      "hd_on_cva_off_ns": true
+    },
+    "W_P1_ppk23_f": 0.0,
+    "W_P1_DA1": -1.8,
+    "W_P1_LC10a": 0.9,
+    "W_P1_ORN_HD": 1.2
+  },
+  "n_illegal_fail_closed": 3,
+  "legal_promoted": true
+}
