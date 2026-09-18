@@ -14,9 +14,9 @@ REPO = Path(__file__).resolve().parents[1]
 
 
 def test_lock_matches_live_run() -> None:
-    live = build_lock(science_sha="b299b1e")
+    live = build_lock(science_sha="20c0d86")
     stored = json.loads(LOCK_PATH.read_text(encoding="utf-8"))
-    assert stored["science_sha"] == "b299b1e"
+    assert stored["science_sha"] == "20c0d86"
     for key in ("question", "finding", "n_illegal_fail_closed", "legal_promoted"):
         assert stored[key] == live[key]
     assert stored["n_illegal_fail_closed"] == 3

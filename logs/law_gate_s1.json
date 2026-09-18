@@ -2,7 +2,7 @@
   "schema": "fly_law_gate.v1",
   "question": "Can published MaleCNS / FlyWire signs on a frozen courtship slice be encoded as GraphForge laws so an agent is not allowed to report \"done\" after a weight rewrite that breaks the gate you already study?",
   "finding": "On this frozen slice, unpublished sign rewrites cannot promote.",
-  "science_sha": "b299b1e",
+  "science_sha": "20c0d86",
   "parent": {
     "repo": "fly_icarus",
     "sha": "2cf5fd6"
