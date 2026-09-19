@@ -23,6 +23,20 @@ Ablating DA1 turns the cVA term off, so 3b no longer rejects. Folding unpublishe
 
 Female template count: FlyWire 139,255. Male template count: MaleCNS 166,691.
 
+## Methods card
+
+Copied from `METHODS.yaml`.
+
+| Field | Value |
+|-------|-------|
+| Object | constrained toy dynamics |
+| Status | Closed |
+| Falsifier | unpublished sign rewrite promotes |
+| n / seeds | 1 slice; four rewrites in the lock table |
+| Science lock | `20c0d86` |
+| Pre-specified | false |
+
+
 ## How to run
 
 ```
@@ -42,6 +56,8 @@ Do not overwrite `logs/law_gate_s1.json` once locked. Do not overwrite `data/tem
 | `data/templates/male_p1.json` | 11-cell published-sign schema from `@2cf5fd6` |
 | `data/frozen/published_signs.json` | Locked P1 signs and N&S claim |
 | `logs/law_gate_s1.json` | Four-path lock: three refuse, one commit |
+| `METHODS.yaml` | Methods card |
+| `CITATION.cff` | Citation file; DOI empty until a deposit exists |
 | `AGENTS.md` | Project rules and VBD |
 | `NEXT.md` | Closed |
 | `THIRD_PARTY.md` | Connectome attribution |
