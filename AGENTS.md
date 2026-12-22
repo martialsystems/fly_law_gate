@@ -1,6 +1,6 @@
 # Agent notes: fly_law_gate
 
-MIT for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
+MITNC-1.0 for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
 
 Question: Can published MaleCNS / FlyWire signs on a frozen courtship slice be encoded as GraphForge laws so an agent is not allowed to report "done" after a weight rewrite that breaks the gate you already study?
 
